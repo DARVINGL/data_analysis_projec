@@ -4,7 +4,7 @@
 
 - **Автор:** Иванов Даниил Алексеевич, гр. ИСП4/23 (ЧКИ РУК)
 - **Преподаватель:** Теленков Константин Олегович
-- **Репозиторий:** https://github.com/DARVINGL/data_analysis_project/tree/main/lab1
+- **Репозиторий:** [https://github.com/DARVINGL/data_analysis_project/tree/main/lab1](https://github.com/DARVINGL/data_analysis_projec)
 
 ## 1. Описание набора данных (`wine.csv`)
 
